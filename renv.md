@@ -1,7 +1,7 @@
-renv and projects
+renv and quarto and projects
 ================
 ANLY 503 Instructors <br/> (Last edited: Dasgupta)
-2/9/23
+February 9, 2023
 
 If you create multiple projects but want to use the same R environment
 for all of them (e.g., homeworks, labs, project), there is a way.
